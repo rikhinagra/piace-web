@@ -101,7 +101,6 @@ export default function Hero() {
               fontSize: "14px",
               lineHeight: "18px",
               color: "#d2d6dc",
-              whiteSpace: "nowrap",
               marginTop: "clamp(12px, 1.5vw, 20px)",
             }}>
               FREE MIGRATION WE MOVE YOUR CASES, YOU KEEP PRACTICING
