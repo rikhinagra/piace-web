@@ -24,7 +24,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   weight: ["400", "500", "600", "700", "800"],
 });
 
-const TITLE = "PIace | AI-native case management for personal injury firms";
+const TITLE = "PiAce | AI-native case management for personal injury firms";
 const DESCRIPTION =
   "AI-native case management for personal injury firms. Intake, medical chronologies, demand letters and deadlines, with AI inside every step.";
 
@@ -32,10 +32,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: TITLE,
-    template: "%s | PIace",
+    template: "%s | PiAce",
   },
   description: DESCRIPTION,
-  applicationName: "PIace",
+  applicationName: "PiAce",
   keywords: [
     "personal injury case management",
     "PI law firm software",
@@ -46,11 +46,11 @@ export const metadata: Metadata = {
     "SmartAdvocate alternative",
     "legal case management",
     "law firm automation",
-    "PIace",
+    "PiAce",
   ],
-  authors: [{ name: "PIace" }],
-  creator: "PIace",
-  publisher: "PIace",
+  authors: [{ name: "PiAce" }],
+  creator: "PiAce",
+  publisher: "PiAce",
   category: "technology",
   alternates: {
     canonical: "/",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    siteName: "PIace",
+    siteName: "PiAce",
     title: TITLE,
     description: DESCRIPTION,
     locale: "en_US",
@@ -106,8 +106,8 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": ["SoftwareApplication", "Organization"],
-              name: "PIace",
-              alternateName: "PIace.ai",
+              name: "PiAce",
+              alternateName: "PiAce.ai",
               description:
                 "AI-native case management software built for personal injury law firms. Intake, medical chronologies, demand letters, deadlines, client texting, and settlement tracking with AI agents inside every stage.",
               url: SITE_URL,
