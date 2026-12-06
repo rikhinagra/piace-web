@@ -20,9 +20,11 @@ export default function Footer() {
           <div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/piace-logo.png"
-              alt="PIace"
-              style={{ height: "42px", width: "auto", display: "block", marginBottom: "12px" }}
+              src="/piace-ai-logo.png"
+              alt="PiAce logo"
+              width={256}
+              height={256}
+              style={{ height: "40px", width: "auto", display: "block", marginBottom: "12px" }}
             />
             <p
               style={{
