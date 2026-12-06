@@ -79,8 +79,8 @@ const slides = [
   {
     tag: "COLLABORATION",
     heading: "Teamwork, built right in",
-    body: "Communicate with your team directly inside Piace. Tag cases, share key documents, and coordinate smoothly without switching apps.",
-    note: "Chat, share documents, and keep every case moving, all without leaving Piace.",
+    body: "Communicate with your team directly inside PiAce. Tag cases, share key documents, and coordinate smoothly without switching apps.",
+    note: "Chat, share documents, and keep every case moving, all without leaving PiAce.",
     video: "/lg-07-team.mp4",
     duration: 3200,
   },

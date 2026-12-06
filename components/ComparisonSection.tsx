@@ -87,7 +87,7 @@ export default function ComparisonSection() {
             <em className="serif-em" style={{ color: "#eae0fd" }}>each stage.</em>
           </h2>
           <p style={{ fontFamily: "var(--font-inter), sans-serif", fontWeight: 400, fontSize: "clamp(14px, 2.22vw, 32px)", color: "#9eaebb", lineHeight: 1.38, margin: 0 }}>
-            Piace tracks your personal injury files from first contact to settlement check, actively
+            PiAce tracks your personal injury files from first contact to settlement check, actively
             processing medical records, organizing evidence and drafting required documents.
           </p>
         </div>

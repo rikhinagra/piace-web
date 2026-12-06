@@ -5,12 +5,12 @@ import Reveal from "./Reveal";
 
 const faqs = [
   {
-    q: "What is PIace?",
-    a: "PIace is AI-native case management built specifically for personal injury firms. Intake, medical chronologies, demand letters, deadlines, client texting, and settlement tracking all live in one system, with AI agents working inside every stage, not bolted on as a separate tool.",
+    q: "What is PiAce?",
+    a: "PiAce is AI-native case management built specifically for personal injury firms. Intake, medical chronologies, demand letters, deadlines, client texting, and settlement tracking all live in one system, with AI agents working inside every stage, not bolted on as a separate tool.",
   },
   {
-    q: "How is PIace different from CASEpeer or SmartAdvocate?",
-    a: "Traditional PI software added AI as a writing assistant on top of an older platform. PIace was built AI-native from day one: the agents read your records, draft your demands, watch your statutes, and qualify your leads as part of the case workflow itself.",
+    q: "How is PiAce different from CASEpeer or SmartAdvocate?",
+    a: "Traditional PI software added AI as a writing assistant on top of an older platform. PiAce was built AI-native from day one: the agents read your records, draft your demands, watch your statutes, and qualify your leads as part of the case workflow itself.",
   },
   {
     q: "What does the AI actually do on a case?",
@@ -36,9 +36,9 @@ export default function Faq() {
           <div className="sec-head">
             <span className="pill">Faqs</span>
             <h2>
-              Your Questions About PIace, <span className="serif">Answered</span>
+              Your Questions About PiAce, <span className="serif">Answered</span>
             </h2>
-            <p>Learn more about how PIace can transform your firm.</p>
+            <p>Learn more about how PiAce can transform your firm.</p>
           </div>
         </Reveal>
 

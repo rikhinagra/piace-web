@@ -11,13 +11,13 @@ const stages = [
     num: "02",
     label: "TREATMENT",
     headline: "You review the chronology. You don't build it.",
-    body: "Incoming medical bills and treatment sheets are processed on receipt. Piace automatically logs codes, flags treatment gaps, and builds the timeline.",
+    body: "Incoming medical bills and treatment sheets are processed on receipt. PiAce automatically logs codes, flags treatment gaps, and builds the timeline.",
   },
   {
     num: "03",
     label: "DEMAND",
     headline: "You edit a draft. You don't start from blank.",
-    body: "Once treatment is complete, Piace drafts a comprehensive policy-limit demand package — your special damages, medical narrative, and firm voice already inside.",
+    body: "Once treatment is complete, PiAce drafts a comprehensive policy-limit demand package — your special damages, medical narrative, and firm voice already inside.",
   },
   {
     num: "04",
@@ -92,7 +92,7 @@ export default function ProductSection() {
               <em className="serif-em">each stage.</em>
             </h2>
             <p className="sec-sub">
-              Piace tracks your personal injury files from first contact to
+              PiAce tracks your personal injury files from first contact to
               settlement check, actively processing medical records, organizing
               evidence and drafting required documents.
             </p>

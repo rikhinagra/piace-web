@@ -125,7 +125,7 @@ export default function DemoSection() {
           <div className="sec-head">
             <span className="pill">See it work</span>
             <h2>
-              A Real Case, <span className="serif">Moving</span> Through PIace.
+              A Real Case, <span className="serif">Moving</span> Through PiAce.
             </h2>
             <p>
               Watch a matter go from first call to drafted demand, with the
@@ -140,7 +140,7 @@ export default function DemoSection() {
               <span className="demo-dot" style={{ background: "#ff5f57" }} />
               <span className="demo-dot" style={{ background: "#febc2e" }} />
               <span className="demo-dot" style={{ background: "#28c840" }} />
-              <span className="demo-title">PIace · Okafor v. Halstead</span>
+              <span className="demo-title">PiAce · Okafor v. Halstead</span>
               <span className="demo-live">
                 <i /> LIVE DEMO
               </span>
